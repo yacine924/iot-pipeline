@@ -21,7 +21,7 @@ A complete **IoT data pipeline** that collects sensor data, stores it in SQLite,
 
 ```bash
 # Clone
-git clone https://github.com/yacine924/iot-pipeline.git
+git clone https://github.com/Yacinxe/iot-pipeline.git
 cd iot-pipeline
 
 # Run with Docker
